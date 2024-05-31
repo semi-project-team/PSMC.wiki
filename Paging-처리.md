@@ -12,7 +12,11 @@
 
 ## 3. 페이징 처리
 
-@Pathvariable 을 통해서 취득한 현재 페이지에 대한 정보를 통해 보여줘야하는 데이터의 범위를 결정 할 수 있습니다
+![Group 19](https://github.com/semi-project-team/PSMC/assets/158137025/b53802cd-dfbf-4dcb-ae7b-e1a5839a2185)
+
+pagination 을 통해서 페이지에 대한 정보를 controller 에게 제공
+
+@Pathvariable 을 통해서 취득한 뷰 페이지에서 요구하는 페이지에 대한 데이터의 범위를 결정 할 수 있습니다
 
 현재 theralink 의 경우 프로젝트를 한페이지에 5개의 데이터를 보여주기로 했습니다
 
